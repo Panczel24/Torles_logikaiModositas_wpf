@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "Wpf": {
+      "commandName": "Project"
+    },
+    "Torles_logikaiModositas_console": {
+      "commandName": "Project",
+      "commandLineArgs": "--stat"
+    }
+  }
+}
